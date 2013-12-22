@@ -42,7 +42,7 @@ GPLv2. Imported projects have their own license.
 Please consult the README file in order to setup an environment for testing purposes of the application. Note that architecture specific code won't work (just the GPIO for the moment). The application is based on the micro-CernVM web appliance agent developed at CERN by Vasilis Nicolaou and documentation section contains documents for that web application but are highly relevant to the forked version (the pi-web-agent)
 
 # Documentation
-[Report](cds.cern.ch/record/1598062/files/report.pdf‎) (only relevant information of the web application, ignore update management section)
+[Report](http://cds.cern.ch/record/1598062/files/report.pdf‎) (only relevant information of the web application, ignore update management section)
 
 [Presentation](https://www.dropbox.com/s/0cr26t68qoa3i7e/presentation.pdf) (first 9 slides)
 
