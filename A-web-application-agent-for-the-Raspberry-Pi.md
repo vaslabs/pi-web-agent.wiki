@@ -1,5 +1,8 @@
 # pi-web-agent
 The pi-web-agent is a web application that aims to provide a more user friendly way of interacting with the Raspberry Pi and performing basic tasks by eliminating the need of using the command line directly.
+# How to use
+After starting the pi-web-agent service _sudo /etc/init.d/pi-web-agent start_ , you can access the application with your browser via either https://raspberrypi:8003 or https://ip_address_of_your_pi:8003 if your internet router does not resolve hostnames to IPs. To access the application inside your pi just access the local host without https: http://127.0.0.1:8004
+
 # Provided functionalities
 The web application currently provides the following functionalities:
 * Firewall management by controlling the iptables.
