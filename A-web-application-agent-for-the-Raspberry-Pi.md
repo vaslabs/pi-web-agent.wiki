@@ -7,7 +7,7 @@ After starting the pi-web-agent service _sudo /etc/init.d/pi-web-agent start_ , 
 The web application currently provides the following functionalities:
 * Firewall management by controlling the iptables.
 * A package management system for installing useful applications easily.
-* Service management for disabling services to start on boot
+* Service management for starting or stopping services
 * Update management for updating the underlying Linux distribution with a simple click
 * GPIO management for controlling the pins on the Raspberry Pi (special thanks to the author of wiringPi for his excellent open source program)
 * General purpose information of the system (memory usage, disk capacity, ip, cronjobs, swap usage)
