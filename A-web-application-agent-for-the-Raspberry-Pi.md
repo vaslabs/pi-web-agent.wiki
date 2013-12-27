@@ -21,7 +21,7 @@ Currently the Firewall management section displays the current state of the ipta
 The package management provides a list with useful packages and a short description. You can request an uninstall or install of the application by simply clicking on the switch button.
 
 ## Service management
-Service management is under review for change because it provides only the capability of disabling a service from being spawned on boot time. A version where you can stop/start registered services will replace this one on the next release.
+Service management allows you to stop or start services. Only services with known state are shown
 
 ## Update management
 The update management aims to arrange or the hassle about updates for you. It takes care of checking for updates and notifies you on the live information feed. The update section also provides information of weather there is an update or not and if yes, it provides a list of packages with there description that need update. The update can be initiated with a simple click of a button at the end of that list.
