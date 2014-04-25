@@ -13,6 +13,8 @@ The web application currently provides the following functionalities:
 * General purpose information of the system (memory usage, disk capacity, ip, cronjobs, swap usage)
 * Tightvnc is provided, by setting up a vncboot service and enabling users to use tightvnc java applet to access the system by the tightvnc viewer (special thanks to tightvnc for their open source tightvnc client)
 * Power management for rebooting or powering off the system with a simple click
+* Pi camera controller, including snapshots and live streaming
+* Radio application for streaming radio or other music from URL
 
 ## Firewall management
 Currently the Firewall management section displays the current state of the iptables. Enabling input for altering the iptables state is under development
@@ -32,11 +34,18 @@ The GPIO management provides access to the General Purpose Input Output pins on 
 ## VNC
 VNC is very important because most users want to access their pi from their laptop and have an image of the desktop in their screen. That's why the application has the tightvnc server as a dependency and provides the tightvnc client java applet. The whole vnc solution is pre-setup and only clicking at the vnc section should work. The tightvnc service on the RPi should be started manually because you need to setup a password.
 
+## Pi camera controller
+You can click snapshot and the application will trigger the camera (if present) to take a new picture. Bare in mind that on reinstall the images are deleted. Images are placed in _/usr/share/pi-web-agent/camera-media/_ . To start live streaming click _Live Stream_ . You need the vlc plugin for your browser and the vlc media player installed on your pi (installation process takes care of this). Use the buttons at the bottom to control the camera and video.
+
+## Radio application
+Find a URL you want to stream from e.g. an internet radio channel. Put it in the text box provided. You can adjust the volume and audio output and then press _Start Stream_ . While the radio is playing you can re-adjust the volume or configure the equalizer provided at the bottom.
+
 # Requirements
 Currently the web application agent supports the Raspberry Pi with Raspbian installed. Any debian based Linux distribution should also work but is not thoroughly tested yet.
+In order to access the application with all features available you need Firefox or Google Chrome with Java enabled (for VNC) and the vlc plugin present (for the live stream to work). The other features work on any other browser.
 
 # Authors
-Vasilis Nicolaou, Angelos Georgiadis, Georgios Chairepetis, Kyriacos Georgiou and Maria Charalambous
+Vasilis Nicolaou, Angelos Georgiadis, Georgios Chairepetis, Andreas Galazis, Kyriacos Georgiou and Maria Charalambous
 
 # License
 GPLv2. Imported projects have their own license.
