@@ -15,7 +15,9 @@
 
 You may want to write your module in C to get optimal performance. This is possible if your module satisfies the following:
 1. All the html code is stored in the templates/ directory.
+
 2. Your javascript code is either in-line the HTML or loaded from a file in css/ directory (recommended)
+
 3. Dynamically generated HTML only happens on client side.
 
 From then, the only thing that your C file does is read from a file (the template) and print it out using the [framework.c](https://github.com/vaslabs/pi-web-agent/blob/master/usr/libexec/pi-web-agent/etc/config/framework.c) methods. You have to place the framework.c under /usr/libexec/pi-web-agent/etc/config/ in order to compile your module (see [index.c](https://github.com/vaslabs/pi-web-agent/blob/master/usr/libexec/pi-web-agent/cgi-bin/index.c) for example).
