@@ -12,6 +12,7 @@
 8. Every other functionality should be accessed through the api. The API must return a json response (with **composeJS** from **HTMLPageGenerator** module). From that response, on client side (and only on client side) render your html template with javascript.
 
 **Developing C based modules**
+
 You may want to write your module in C to get optimal performance. This is possible if your module satisfies the following:
 1. All the html code is stored in the templates/ directory.
 2. Your javascript code is either in-line the HTML or loaded from a file in css/ directory (recommended)
