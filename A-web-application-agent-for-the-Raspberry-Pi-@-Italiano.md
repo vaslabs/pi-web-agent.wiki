@@ -6,17 +6,17 @@ Dopo aver avviato il servizio pi-web-agent _sudo start_ /etc/init.d/pi-web-agent
 # Funzionalità fornite
 L'applicazione web fornisce attualmente le seguenti funzionalità:
 * Gestione Firewall controllando le iptables.
-* Un sistema di gestione dei pacchetti per l'installazione di applicazioni utili facilmente.
-* La gestione dei servizi per l'avvio o l'arresto dei servizi
-* Gestione di aggiornamento per l'aggiornamento della distribuzione Linux sottostante con un semplice click
-* Gestione GPIO per controllare i perni sul Raspberry Pi (un grazie speciale a l'autore del wiringPi per l'ottimo programma open source)
-* Gestione file per sfogliare i file di casa, riprodurre file audio o interagire con il gestore di avvio.
-* Informazioni generali finalità del sistema (utilizzo della memoria, la capacità del disco, ip, cronjobs, l'utilizzo dello swap)
-* TightVNC è fornito, attraverso la creazione di un servizio di vncboot e consentendo agli utenti di utilizzare TightVNC java applet per accedere al sistema da parte dello spettatore TightVNC (un grazie speciale a tightvnc per il loro cliente tightvnc open source)
+* Un facile sistema di gestione dei pacchetti per l'installazione di applicazioni utili.
+* Semplice gestione dell'avvio o l'arresto dei servizi.
+* Gestione dell'aggiornamento della distribuzione Linux sottostante con un semplice click.
+* Gestione GPIO per controllare i pin sul Raspberry Pi (un grazie speciale all'autore del wiringPi per l'ottimo programma open source)
+* Gestione file per sfogliare la home, riprodurre file audio o interagire con il gestore di avvio.
+* Informazioni generali del sistema (utilizzo della memoria, la capacità del disco, ip, cronjobs, l'utilizzo dello swap)
+* TightVNC è fornito, attraverso la creazione di un servizio di vncboot e consentendo agli utenti di utilizzare TightVNC java applet per accedere al sistema da parte dello spettatore TightVNC (un grazie speciale a tightvnc per il loro client tightvnc open source)
 * Gestione dell'alimentazione per riavviare o spegnere il sistema con un semplice click
 * Controller della telecamera Pi, compresi istantanee e live streaming
 * Applicazione Radio per lo streaming radio o altra musica da URL
-* Un manager di avvio per rendere facilmente i vostri script iniziano il tempo di avvio.
+* Manager di avvio per rendere facilitare i vostri script all'avvio.
 * Un manager Volume per controllare il volume di uscita del Pi.
 
 ## Gestione Firewall
