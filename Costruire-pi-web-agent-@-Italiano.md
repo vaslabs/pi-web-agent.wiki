@@ -8,10 +8,10 @@ Se si clonato il ramo variazione progetto altrimenti estrarre la zip.
 
 Modificare il _main_part1.htm nella directory template, rimuovere tutte le linee ad eccezione
 
-<link rel = href "stylesheet" = "// code.jquery.com/ui/1.11.0/themes/smoothness/jquery-ui.min.css">
+> \<link rel = href "stylesheet" = "// code.jquery.com/ui/1.11.0/themes/smoothness/jquery-ui.min.css"\>
 
-<script src = "// code.jquery.com/ui/1.11.0/jquery-ui.min.js"> </ script>
-dal tag <html> fino al <! - [if lt IE 8]> (escluso)
+> \<script src = "// code.jquery.com/ui/1.11.0/jquery-ui.min.js"\> \</ script\>
+dal tag \<html\> fino al \<! - [if lt IE 8]\> (escluso)
 
 build.sh Run
 
