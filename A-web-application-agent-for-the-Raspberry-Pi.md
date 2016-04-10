@@ -52,7 +52,7 @@ Currently the web application agent supports the Raspberry Pi with Raspbian inst
 In order to access the application with all features available you need Firefox or Google Chrome with Java enabled (for VNC) and the vlc plugin present (for the live stream to work). The other features work on any other browser.
 
 # Authors
-Vasilis Nicolaou, Angelos Georgiadis, Georgios Chairepetis, Andreas Galazis, Argyris Zardilis
+Vasilis Nicolaou, Andreas Galazis, Argyris Zardilis, Angelos Georgiadis, Georgios Chairepetis,
 
 # License
 GPLv2. Imported projects have their own license.
